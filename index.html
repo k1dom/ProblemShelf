@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProblemShelf · 刷题记录</title>
+<link rel="stylesheet" href="style.css">
+<small>PERSONAL / PRACTICE LOG</small>
+<h1>ProblemShelf</h1>
+<strong id="stats"></strong>
+<section>
+<form id="entry">
+<input id="title" placeholder="题号或题名，如 CF 279B" required maxlength="100" aria-label="题名">
+<input id="tag" placeholder="知识点，如 双指针" maxlength="50" aria-label="知识点">
+<button>添加待练题</button>
+</form>
+</section>
+<input type="search" id="query" placeholder="搜索题名或知识点" aria-label="搜索">
+<select id="filter" aria-label="状态"><option>全部</option><option>待练</option><option>复习中</option><option>已掌握</option></select>
+<button id="backup">导出 JSON</button>
+<button id="restore">导入备份</button>
+<input type="file" id="file" accept=".json" hidden>
+<section id="list"></section>
+<script src="app.js"></script>
+</html>
